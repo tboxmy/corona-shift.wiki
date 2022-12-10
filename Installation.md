@@ -9,23 +9,23 @@ Create a database on MySQL OR Postgresql. E.g. database name coronashift.
 
 Clone project to local PC folder
 
-php artisan migrate
-php artisan db:seed
+`php artisan migrate`
+`php artisan db:seed`
 
 Optional install of example shifts
-php artisan db:seed --class=ExampleShiftsSeeder
+`php artisan db:seed --class=ExampleShiftsSeeder`
 
 Configure database settings in the file .env
 e.g.
-DB_CONNECTION=pgsql
-DB_HOST=127.0.0.1
-DB_PORT=5432
-DB_DATABASE=scheduling
-DB_USERNAME=postgres
-DB_PASSWORD=postgres
+`DB_CONNECTION=pgsql`
+`DB_HOST=127.0.0.1`
+`DB_PORT=5432`
+`DB_DATABASE=scheduling`
+`DB_USERNAME=postgres`
+`DB_PASSWORD=postgres`
 
-composer install
-npm install && npm run dev
-npm run serve
+`composer install`
+`npm install && npm run dev`
+`npm run serve`
 
 Follow the output instructions to open the link in a web browser.
