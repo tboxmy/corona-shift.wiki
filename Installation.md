@@ -8,6 +8,7 @@
 Create a database on MySQL OR Postgresql. E.g. database name coronashift.
 
 Clone project to local PC folder
+
     git clone https://github.com/tboxmy/corona-shift.git corona-shift
 
     php artisan migrate
