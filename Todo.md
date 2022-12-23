@@ -8,6 +8,7 @@ Self notes
 
 Replace jquery when using bootstrap 5 js
 Ref https://getbootstrap.com/docs/5.0/getting-started/javascript/
+https://getbootstrap.com/docs/3.4/javascript/
 
 E.g.
 var tooltipElement = document.getElementById('tooltip');
