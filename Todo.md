@@ -8,5 +8,5 @@ Self notes
 
 Replace jquery when using bootstrap 5.
 E.g.
-ar tooltipElement = document.getElementById('tooltip');
+var tooltipElement = document.getElementById('tooltip');
 var tooltip = new bootstrap.Tooltip(tooltipElement);
